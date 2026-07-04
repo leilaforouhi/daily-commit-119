@@ -1,5 +1,5 @@
 
-def count_words_starting_with(text, letter):
+def count_words_starting_with(text, lette):
     words = text.split()
     return sum(1 for word in words if word.lower().startswith(letter.lower()))
 
